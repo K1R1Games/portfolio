@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nursultan - Лучший чит-клиент 2025</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+</head>
+<body>
+  <!-- Частицы -->
+  <canvas id="particles"></canvas>
+
+  <!-- Переключатель темы -->
+  <div class="theme-switch">
+    <input type="checkbox" id="theme-toggle">
+    <label for="theme-toggle"></label>
+  </div>
+
+  <header class="navbar" id="navbar">
+    <div class="container">
+      <div class="logo">
+        <img src="https://i.imgur.com/9XbL5yK.png" alt="Nursultan"> Nursultan
+      </div>
+      <nav>
+        <a href="#home" class="nav-link">Главная</a>
+        <a href="#features" class="nav-link">Функции</a>
+        <a href="#advantages" class="nav-link">Преимущества</a>
+        <a href="#reviews" class="nav-link">Отзывы</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+      </nav>
+      <a href="#" class="discord-btn pulse" id="openModal">
+        <i class="fab fa-discord"></i> Купить
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero с видео -->
+  <section class="hero" id="home">
+    <video autoplay muted loop playsinline>
+      <source src="https://i.imgur.com/3jK8mP2.mp4" type="video/mp4">
+    </video>
+    <div class="overlay"></div>
+    <div class="container" data-aos="fade-up">
+      <h1 class="gradient-text">Experience the Best Cheat Client</h1>
+      <p data-aos="fade-up" data-aos-delay="200">
+        Nursultan — молниеносный, без ключа, полностью бесплатный.
+      </p>
+      <button class="download-btn" id="fakeDownload" data-aos="fade-up" data-aos-delay="400">
+        <i class="fas fa-download"></i> Скачать бесплатно
+      </button>
+      <div class="progress-bar" id="progressBar"><div class="fill"></div></div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features-showcase" id="features">
+    <div class="container grid-2">
+      <div class="feature-card large tilt" data-aos="fade-right">
+        <h3>External Execution</h3>
+        <p>Запуск скриптов внешне без ключа.</p>
+        <div class="mockup" style="background-image:url('https://i.imgur.com/5nD5QjH.jpg')"></div>
+      </div>
+      <div class="feature-card tilt" data-aos="fade-left" data-aos-delay="200">
+        <h3>Lightning Fast Performance</h3>
+        <p>Мгновенное выполнение скриптов.</p>
+        <div class="mockup" style="background-image:url('https://i.imgur.com/0vN8p9k.jpg')"></div>
+      </div>
+      <div class="feature-card tilt" data-aos="fade-left" data-aos-delay="400">
+        <h3>100% Free & Keyless</h3>
+        <p>Без ключей, 100 % бесплатно.</p>
+        <div class="mockup" style="background-image:url('https://i.imgur.com/3jK8mP2.jpg')"></div>
+      </div>
+      <div class="feature-card tilt" data-aos="fade-left" data-aos-delay="600">
+        <h3>User Interface</h3>
+        <p>Чистый, современный, настраиваемый UI.</p>
+        <div class="mockup" style="background-image:url('https://i.imgur.com/7pL2vXs.jpg')"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Advantages -->
+  <section class="advantages" id="advantages">
+    <div class="container">
+      <h2 data-aos="fade-up">Наши преимущества</h2>
+      <p data-aos="fade-up" data-aos-delay="200">Всё, что вы получите после покупки.</p>
+      <div class="grid-3">
+        <!-- 5 карточек как раньше -->
+        <div class="adv-card tilt" data-aos="zoom-in" data-aos-delay="100"><i class="fas fa-eye"></i><h3>Красивый внешний вид</h3><p>Много визуальных функций...</p></div>
+        <div class="adv-card tilt" data-aos="zoom-in" data-aos-delay="300"><i class="fas fa-cogs"></i><h3>Настраиваемость</h3><p>Гибкие конфиги...</p></div>
+        <div class="adv-card tilt" data-aos="zoom-in" data-aos-delay="500"><i class="fas fa-rocket"></i><h3>Оптимизация</h3><p>Работает даже на слабых ПК...</p></div>
+        <div class="adv-card tilt" data-aos="zoom-in" data-aos-delay="700"><i class="fas fa-sync"></i><h3>Частые обновления</h3><p>Новые фичи каждую неделю...</p></div>
+        <div class="adv-card tilt" data-aos="zoom-in" data-aos-delay="900"><i class="fas fa-headset"></i><h3>Лучшая поддержка</h3><p>24/7 в Discord...</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <h2 data-aos="fade-up">Отзывы игроков</h2>
+      <div class="carousel" data-aos="fade-up" data-aos-delay="200">
+        <div class="slide active"><p>"Лучший клиент за всё время! X-Ray работает идеально!"</p><span>— DarkKiller</span></div>
+        <div class="slide"><p>"Летаю на серверах уже 3 месяца — бан не словил"</p><span>— ProCheater</span></div>
+        <div class="slide"><p>"Поддержка отвечает за 2 минуты, респект!"</p><span>— MinecraftLover</span></div>
+        <button class="prev"><i class="fas fa-chevron-left"></i></button>
+        <button class="next"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <h2 data-aos="fade-up">Часто задаваемые вопросы</h2>
+      <div class="accordion">
+        <div class="item" data-aos="fade-up">
+          <div class="question"><span>Безопасно ли использовать?</span><i class="fas fa-plus"></i></div>
+          <div class="answer">Да, мы используем самые современные методы обхода античитов.</div>
+        </div>
+        <div class="item" data-aos="fade-up" data-aos-delay="200">
+          <div class="question"><span>Нужен ли ключ?</span><i class="fas fa-plus"></i></div>
+          <div class="answer">Нет, клиент полностью keyless.</div>
+        </div>
+        <div class="item" data-aos="fade-up" data-aos-delay="400">
+          <div class="question"><span>Работает на всех серверах?</span><i class="fas fa-plus"></i></div>
+          <div class="answer">Да, включая Hypixel, Mineplex, 2b2t и т.д.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats" id="stats">
+    <div class="container grid-4">
+      <div class="stat-card tilt" data-aos="flip-left"><i class="fas fa-users"></i><h3>Пользователей</h3><p class="count">282496</p></div>
+      <div class="stat-card tilt" data-aos="flip-left" data-aos-delay="200"><i class="fas fa-play-circle"></i><h3>Запусков</h3><p class="count">10782077</p></div>
+      <div class="stat-card tilt" data-aos="flip-left" data-aos-delay="400"><i class="fas fa-sync"></i><h3>Обновлений</h3><p class="count">1137</p></div>
+      <div class="stat-card tilt" data-aos="flip-left" data-aos-delay="600"><i class="fas fa-calendar"></i><h3>Дней онлайн</h3><p class="count">1187</p></div>
+    </div>
+  </section>
+
+  <!-- Modal -->
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <span class="close">×</span>
+      <h2>Покупка Nursultan Premium</h2>
+      <p>Цена: <b>990 ₽</b> (пожизненно)</p>
+      <a href="https://boosty.to/nursultan" target="_blank" class="boosty-btn">Оплатить через Boosty</a>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="footer-logo">NURSULTAN</div>
+      <p class="copyright">Copyright © NursultanClient 2025</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.7.0/dist/vanilla-tilt.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
